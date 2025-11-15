@@ -1,3 +1,4 @@
+import utils.session
 from  langchain_community.document_loaders import PyPDFLoader
 import  os
 from langchain_text_splitters import RecursiveCharacterTextSplitter
